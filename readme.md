@@ -2,7 +2,7 @@
 
 A simple static HTML/CSS project.
 
-> Assignment: Practicing UI by @sharyians Coding School
+> Assignment-A2-project1: Practicing UI by @sharyians Coding School
 
 ## Overview
 
@@ -12,7 +12,8 @@ This project is a learning exercise in layout, responsive design, and CSS fundam
 
 ![Project Screenshot](./expectedOutput.webp)
 
-Screenshot of the final UI page.
+## Output UI
+![Project Screenshot](./output.png)
 
 ## Project Structure
 
@@ -22,11 +23,10 @@ project1/
 |-- style.css
 |-- readme.md
 `-- images/
-	`-- (your screenshots here)
 ```
 
 ## Live Demo
-[see here]()
+[see here](https://astro-winter-collection-ui.vercel.app/)
 
 
 
